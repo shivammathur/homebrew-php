@@ -1,9 +1,8 @@
 class PhpAT84Zts < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://www.php.net/distributions/php-8.4.28.tar.xz"
-  mirror "https://fossies.org/linux/www/php-8.4.28.tar.xz"
-  sha256 "0c8ec360e5dd8154f270b2fd50cd44ecc824e6ee39c85f911312b80d4daecd72"
+  url "https://www.php.net/distributions/php-8.4.29.tar.xz"
+  sha256 "f9b561a9990affaf48d0bec376a6b8c15c3324db0eac178b2a90a31bd285db47"
   license all_of: [
     "PHP-3.01",
 
@@ -32,15 +31,6 @@ class PhpAT84Zts < Formula
   livecheck do
     url "https://www.php.net/downloads?source=Y"
     regex(/href=.*?php[._-]v?(#{Regexp.escape(version.major_minor)}(?:\.\d+)*)\.t/i)
-  end
-
-  bottle do
-    root_url "https://ghcr.io/v2/shivammathur/php"
-    sha256 arm64_golden_gate: "8a5e44fa493942aa92d5a9b95415f75f492cf3a91ee983aa53b83f85f15abd3d"
-    sha256 arm64_tahoe:       "7fdb29344e0f031b1c4a6db10dc877de680f4a63ac617006f448acaa2a174eb7"
-    sha256 arm64_sequoia:     "6e4b7764cd331003c7ce7fcf20d52694682c1c51334e066459b74e980c7fb702"
-    sha256 arm64_linux:       "8f087b3797ff4fb1779d0b39820d8b7873a7c1909f30f7d0f63df887c34de765"
-    sha256 x86_64_linux:      "a32cd78337ee0c142685d1e0e1c7bbf35ebcda606f4b9201dc110b0da6ce3550"
   end
 
   keg_only :versioned_formula

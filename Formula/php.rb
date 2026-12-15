@@ -2,9 +2,8 @@ class Php < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
   # Should only be updated if the new version is announced on the homepage, https://www.php.net/
-  url "https://www.php.net/distributions/php-8.6.0.tar.xz"
-  mirror "https://fossies.org/linux/www/php-8.6.0.tar.xz"
-  sha256 "5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087"
+  url "https://www.php.net/distributions/php-8.6.1.tar.xz"
+  sha256 "0f10e14e6ba8727db99623ec63f71db63f7057bb64553b6da5b6332673cb95dd"
   license all_of: [
     "PHP-3.01",
 
@@ -34,15 +33,6 @@ class Php < Formula
   livecheck do
     url "https://www.php.net/downloads?source=Y"
     regex(/href=.*?php[._-]v?(\d+(?:\.\d+)+)\.t/i)
-  end
-
-  bottle do
-    root_url "https://ghcr.io/v2/shivammathur/php"
-    sha256 arm64_golden_gate: "6d58a8e88dc07ddcf6436e731d3c31fd61aaff68008abf1b222f12c1892fa068"
-    sha256 arm64_tahoe:       "838ff4baa699be7640f53b5131c619800acb3c6481fd88e1799e6660c74947c0"
-    sha256 arm64_sequoia:     "dd9394848639fa9edc287cd61fc38a85cef45c56a04032e1674fcf4405ceac5c"
-    sha256 arm64_linux:       "4209474de730a689e10b0fc98fbbf8b333abe74319b1c903817412e0d0d8d05e"
-    sha256 x86_64_linux:      "53375c1cce9f91e4aa44f972b1096a6b5daeecb41916b9f73e76c2a3f1be6e60"
   end
 
   depends_on "bison" => :build

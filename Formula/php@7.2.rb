@@ -1,23 +1,12 @@
 class PhpAT72 < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/31b9324026a97a5255ffa24107c48c6e2a9c0a8b.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/b5fab7d6baf1aecc794987fa899d7ad5caa073e5.tar.gz"
   version "7.2.34"
-  sha256 "c68605c387149e04a20b193fcb93c8b65a859b7ab3f4b77b12339f83d6583319"
+  sha256 "597200f15e3bddb823976cc4bc403fcdbd4f805dbf66b73af76bc4f94956fa31"
   license "PHP-3.01"
-  revision 20
+  revision 21
   compatibility_version 1
-
-  bottle do
-    root_url "https://ghcr.io/v2/shivammathur/php"
-    rebuild 3
-    manifest_sha256 "35edc2c2a1d42392f546b2b2352ac4df36869d75ee7d937f1a92fc7defef9956"
-    sha256 arm64_golden_gate: "1f787898ea701307dbe7e3a39b8a033e21c8a07698ec2e74552ebdc32901b44f"
-    sha256 arm64_tahoe:       "8352e9a1a19c898402eed696446cc676b3218b0a44f5c588afa2711693b2cb50"
-    sha256 arm64_sequoia:     "6aedb8b637782dc96013a48d9fab38f3a186e0cc7967c15a4317eb83dffe2c75"
-    sha256 arm64_linux:       "ce6ee06cc76578962cdc6cb7a2fc5707da29c8170b94c5811e7856a71fb4b974"
-    sha256 x86_64_linux:      "4077859749fdc6f93fc97a288cf8c1cb0becb4bf2c7193b93780d6325942b625"
-  end
 
   keg_only :versioned_formula
 
