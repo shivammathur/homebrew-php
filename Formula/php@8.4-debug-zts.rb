@@ -468,13 +468,15 @@ class PhpAT84DebugZts < Formula
       </FilesMatch>
     EOS
 
-    with_test_process(formula_opt_bin("httpd")/"httpd", "-X", "-f", testpath/"httpd.conf") do
+    # With -X, Apache runs server cleanup in the same process after child cleanup has freed TSRM.
+    httpd = formula_opt_bin("httpd")/"httpd"
+    with_test_process(httpd, "-DFOREGROUND", "-f", testpath/"httpd.conf", signal: "-TERM", pgroup: true) do
       sleep 10
       assert_match expected_output, shell_output("curl -s 127.0.0.1:#{port}")
     end
 
     with_test_process(sbin/"php-fpm", "-y", "fpm.conf") do
-      with_test_process(formula_opt_bin("httpd")/"httpd", "-X", "-f", testpath/"httpd-fpm.conf") do
+      with_test_process(httpd, "-X", "-f", testpath/"httpd-fpm.conf") do
         sleep 10
         assert_match expected_output, shell_output("curl -s 127.0.0.1:#{port}")
       end
