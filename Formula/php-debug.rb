@@ -2,9 +2,8 @@ class PhpDebug < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
   # Should only be updated if the new version is announced on the homepage, https://www.php.net/
-  url "https://www.php.net/distributions/php-8.6.0.tar.xz"
-  mirror "https://fossies.org/linux/www/php-8.6.0.tar.xz"
-  sha256 "5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087"
+  url "https://www.php.net/distributions/php-8.6.1.tar.xz"
+  sha256 "0f10e14e6ba8727db99623ec63f71db63f7057bb64553b6da5b6332673cb95dd"
   license all_of: [
     "PHP-3.01",
 
@@ -37,11 +36,11 @@ class PhpDebug < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
-    sha256 arm64_golden_gate: "31d4c6708fe3f08026a0e9e5e8e6c30deaf0c9a7eba2bffce015c12b52520cc7"
-    sha256 arm64_tahoe:       "c6140adf8f7701773284b005dbad2fe3662bea8a31b2ee548c52a63c88e52e87"
-    sha256 arm64_sequoia:     "13993e66214feec14bfff47e73a2380484b7c7f203db60696d5f0953a7d95642"
-    sha256 arm64_linux:       "5cb41bf7807c3f96395a5f5223de55092ba38337ba15e84716bec3a57a98d8a7"
-    sha256 x86_64_linux:      "0839315f05dd862c10ad0863b56c77160c70099689d3732e79c5dd3b6d1ca2ac"
+    sha256 arm64_golden_gate: "8f1b9a0c84b211907690e32e529a1c8efcd0736d572bc8e4e46fbe63f7a60166"
+    sha256 arm64_tahoe:       "4f2f373f202093c3c31bddd6d0f6cc6e9109d8136d03130cdc1b0bf7c072898b"
+    sha256 arm64_sequoia:     "12c37005ad6978667caabf3392ead7be4929347ff56f1d337a947fbe85daba1e"
+    sha256 arm64_linux:       "ec1a53424497083f7f689c906134d77e7840e44af0ca7147e453f65c657392dc"
+    sha256 x86_64_linux:      "fb2b73a42138663913f4572c72db25ec90ab1656d032758ec95c5242b8c6a56f"
   end
 
   depends_on "bison" => :build
