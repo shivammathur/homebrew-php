@@ -9,13 +9,12 @@ class PhpAT80Zts < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
-    rebuild 3
-    manifest_sha256 "e7a081d92f138d5d76ebe475b1644cb2cb9402ea824a2656581eedce93fc8243"
-    sha256 arm64_golden_gate: "6d56ff57b671529eb2e3395a01a673f525d18774c947b4f33e9236c6b20c042d"
-    sha256 arm64_tahoe:       "754a6a740325b429917fe8b8b01ca40e8f9feac6b48275ef5b88272cea13f0b8"
-    sha256 arm64_sequoia:     "05a75afb25cf8829ddfe40137f9a6cea34b9e0fe6fdb216abfa623f7a8a6d14a"
-    sha256 arm64_linux:       "4da5be3ee7fed827fb1641bce437c0f42fef1bfe3d0f574c090499fd2050724d"
-    sha256 x86_64_linux:      "6b7abc5e4593abac9220dbbaba740bfd09050c1ef8c664ac564faa4da410ba32"
+    manifest_sha256 "fad495e48d5b161e5cdb44e1f9d073db081a6f91e79119839d9dd738d12860f0"
+    sha256 arm64_golden_gate: "4507a6f57a4a08ae444c5b182900e934153a82f0a0fe0573487c3fda816eb727"
+    sha256 arm64_tahoe:       "a13e487a65ee07ffa1656da53a87d2c744224cf71695c8e655c2bdc391f787b5"
+    sha256 arm64_sequoia:     "8064e7be9f1bc04ddbba20324dd2b8b3a3b292905ebb31d68ece0dd5d724885f"
+    sha256 arm64_linux:       "c567693b62fe7cf2d7fa494c57ae61c0b7c77bc50677e8b846c25a09bb767154"
+    sha256 x86_64_linux:      "b3372c178b350c9b26c4165c546ed7fba0d173f149f9346a4e173ec43658928c"
   end
 
   keg_only :versioned_formula
