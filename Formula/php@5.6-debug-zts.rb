@@ -1,11 +1,11 @@
 class PhpAT56DebugZts < Formula
   desc "General-purpose scripting language"
   homepage "https://secure.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/25fce28ca29c7bea677695e50c5ed52139122d20.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/8037d554a77c044bc75fb786ecc55bebc3e142c9.tar.gz"
   version "5.6.40"
-  sha256 "779061ac26e633a1fd52317531a8473bf89872408540ee708d8e3fa285a89538"
+  sha256 "99828feba2248ea87cba9e5c4a1f2b70b847b3a8eeee047d215f532ab7e2e1ba"
   license "PHP-3.01"
-  revision 11
+  revision 12
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
