@@ -1,9 +1,9 @@
 class PhpAT81Debug < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/585c0ef8e836db7603181762c86bcd330c005abb.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/bb04eadad34ce84b3a0e2752b4a07723a1e8719f.tar.gz"
   version "8.1.34"
-  sha256 "7350da0c5a6c0d5b285febc7d6e5e0516e8ae99dc0e6e8cf05b1dcd083b07beb"
+  sha256 "889d7675e6141e37f165726cd866e5ce7c150237b7401370f02895caba54f664"
   license all_of: [
     "PHP-3.01",
 
@@ -27,17 +27,15 @@ class PhpAT81Debug < Formula
     "TCL",                   # 7
     "Zlib",                  # 8
   ]
-  revision 6
+  revision 7
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
-    rebuild 3
-    manifest_sha256 "9078b1c7b07d20b4da88728c50d7a5e92a464f99f7a6fa5eea7fd718b8cdb0d1"
-    sha256 arm64_golden_gate: "8cb55ea2faff123d1e71de34409feea400197d145e51501c2d1b9ddb917c0a7e"
-    sha256 arm64_tahoe:       "887749691f41843b506c4e9b13dd424785a78694d58e461671e71c3b57665a87"
-    sha256 arm64_sequoia:     "5d7e66963389f25229b2bf53f6b4f31a13a2c3b667b0f0ce2e5fbeebd7aca228"
-    sha256 arm64_linux:       "ce24dcd112903deb3a6c7efff81a3aab64eec873f28fc54b01d5b0f8bc322c22"
-    sha256 x86_64_linux:      "f5ddb0cd96fcdfcd3b8b66791f171e64a82c215d4882013fe53d2593b0072406"
+    sha256 arm64_golden_gate: "5476429e4b9fd2d8c8448ceb5182726595fb56a3be2ff06eb9960e1476cc8b19"
+    sha256 arm64_tahoe:       "4a588fbf9fad19777ce56efd18793a51db8d8564f15b1263155eb44b37f9afa6"
+    sha256 arm64_sequoia:     "c37d1ba67605eeafe5c8bed376b09f39d2d5b9c57dd075acb6fe75947bd5b19b"
+    sha256 arm64_linux:       "b904a501639084a6be72d029b4a61d08efd11bec932a1361f39fa7d878bfcdb9"
+    sha256 x86_64_linux:      "da8d750094364aae27ccf10ce8fcad0053b151f072e882282f280714ce0e68db"
   end
 
   keg_only :versioned_formula
