@@ -1,11 +1,11 @@
 class PhpAT70 < Formula
   desc "General-purpose scripting language"
   homepage "https://secure.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/421d8fd17a77fbb7c6c9dd4effeccd904025872d.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/23e685d4f0163d1f85f95742dde3f22b1b3d79be.tar.gz"
   version "7.0.33"
-  sha256 "7d75d172343920cbd1ae1a8f02556b290180db94eb0fc308c09a2c926ef601bf"
+  sha256 "a0f3f61ce56810c5550df108121a2a04f6a7bcb70116ffa439e2721c0fb06146"
   license "PHP-3.01"
-  revision 21
+  revision 22
   compatibility_version 1
 
   bottle do
