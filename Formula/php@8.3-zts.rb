@@ -1,9 +1,8 @@
 class PhpAT83Zts < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://www.php.net/distributions/php-8.3.37.tar.xz"
-  mirror "https://fossies.org/linux/www/php-8.3.37.tar.xz"
-  sha256 "0237af84478b7a7649d3964153f1b8653d622550b846f56d63062de683fb86bb"
+  url "https://www.php.net/distributions/php-8.3.38.tar.xz"
+  sha256 "c66ae4a604629c44af9a702a60961053cbc989c3b1796c5d8f525a5a8f0ea415"
   license all_of: [
     "PHP-3.01",
 
@@ -35,11 +34,11 @@ class PhpAT83Zts < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
-    sha256 arm64_golden_gate: "16418c5f8b6aba8385b000d59292faecdcd4dd4611a83e94dceebef69ebbbec0"
-    sha256 arm64_tahoe:       "7b92040317fbe5b49f6c75adb584e7133b53c170027691d1f8fa95ae308789a0"
-    sha256 arm64_sequoia:     "567cb4a0654b86a9efefc55fbbf0139c6896997091b432d9e94e90dd596317ca"
-    sha256 arm64_linux:       "e0121e7ef0d7211a73a64dd83eaaafc862202141b161644c9d243cc759e719d3"
-    sha256 x86_64_linux:      "648f56baab0460b3e32c2277bf0661716de4ebea81688de1a71a5314a5050d43"
+    sha256 arm64_golden_gate: "ba86fe5a2b53a3d24679b82adad1a74cdb8b7a4535ec4d86dbf359365edd1d17"
+    sha256 arm64_tahoe:       "64a94ca3493c44ad4b8bc0d40a10f93f3aa98907b6690bcf4cfa82d532560fd3"
+    sha256 arm64_sequoia:     "48d488e3b4e91c1b7e763dee303d3b40cb3fe6604b5f14a1f8805f53a3aa863c"
+    sha256 arm64_linux:       "84456473884f59fc6f56b6a5861c46832efd481322046dc497672eced65fa725"
+    sha256 x86_64_linux:      "4b7a00dfa6173f5b7ef29f5f299045844b0759e08d889ca8deca35b0ef9ae226"
   end
 
   keg_only :versioned_formula
