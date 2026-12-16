@@ -35,6 +35,15 @@ class Php < Formula
     regex(/href=.*?php[._-]v?(\d+(?:\.\d+)+)\.t/i)
   end
 
+  bottle do
+    root_url "https://ghcr.io/v2/shivammathur/php"
+    sha256 arm64_golden_gate: "446c83e8cc32a69ac04b064a3c7d2c9ba9c34b2d59c8d6ed8a8e33621a8b0b05"
+    sha256 arm64_tahoe:       "40ee6e4f5948c99c482a757b3fae268d4cee5242d49a5278c15cfc4f1bf27112"
+    sha256 arm64_sequoia:     "ef1c4a9ed94905369b643ff3788b8b2d2d9596e8f1117bd4ab6b3940a3840539"
+    sha256 arm64_linux:       "f492bd32ca49f65096c82db3eb0dc9e241b25d5085a84cfdf76aa489641eb78b"
+    sha256 x86_64_linux:      "e1198bca21b02a012198f1c12bbc49d511cdd001fb65f764f4da431f2bf9a43a"
+  end
+
   depends_on "bison" => :build
   depends_on "httpd" => [:build, :test]
   depends_on "pkgconf" => :build

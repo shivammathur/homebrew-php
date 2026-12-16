@@ -33,6 +33,15 @@ class PhpAT84DebugZts < Formula
     regex(/href=.*?php[._-]v?(#{Regexp.escape(version.major_minor)}(?:\.\d+)*)\.t/i)
   end
 
+  bottle do
+    root_url "https://ghcr.io/v2/shivammathur/php"
+    sha256 arm64_golden_gate: "409e59bfc792ea717f830d5a49af469f909ede4e8922cedfaa7852519e961baf"
+    sha256 arm64_tahoe:       "b472acba42ce1d4b5967f51d4be65ad99339c73737ae823b99760e632081e3f2"
+    sha256 arm64_sequoia:     "8b6d2bb6894c37dd415c266ebfb8b3261b8d160b858472f5efc2c0d60d672073"
+    sha256 arm64_linux:       "59d1f245a6b31bd2b1836e252b639e7d0b07e01c71c723ab7ea6e2d15c43a873"
+    sha256 x86_64_linux:      "07a346cfe83a5da592a398f3e8ae62228865533938e66a1d7efb650eceed0daa"
+  end
+
   keg_only :versioned_formula
 
   depends_on "bison" => :build

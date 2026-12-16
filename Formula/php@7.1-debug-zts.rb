@@ -7,6 +7,15 @@ class PhpAT71DebugZts < Formula
   license "PHP-3.01"
   revision 11
 
+  bottle do
+    root_url "https://ghcr.io/v2/shivammathur/php"
+    sha256 arm64_golden_gate: "86aaa6568a04071c9a80751d020df22650e99f11ee5cf101de2eacc46c831d3e"
+    sha256 arm64_tahoe:       "aeca0eed59534327f3a577d049d149a9424b22b0da647740f5c7b3f677e2e0e4"
+    sha256 arm64_sequoia:     "69d71419cb18d7feaf8b68e3b1e91d7e76e9dcea07fc004127edba28e391916f"
+    sha256 arm64_linux:       "a32c2a5cbf4159e25bde9894759345ec3a3199911884451d3c19d8233c96dd6d"
+    sha256 x86_64_linux:      "04d05abe3f7f853ce763ecf5f798cb6224b62a596ce650c00f61e19b83ade046"
+  end
+
   keg_only :versioned_formula
 
   # This PHP version is not supported upstream as of 2019-12-01.

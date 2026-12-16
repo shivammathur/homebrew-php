@@ -33,6 +33,15 @@ class PhpAT84Debug < Formula
     regex(/href=.*?php[._-]v?(#{Regexp.escape(version.major_minor)}(?:\.\d+)*)\.t/i)
   end
 
+  bottle do
+    root_url "https://ghcr.io/v2/shivammathur/php"
+    sha256 arm64_golden_gate: "2ed253aa36267d57f70d0c05a763ab9ad81d0c5018cf99bb546bfaf5c4e74ddb"
+    sha256 arm64_tahoe:       "4e43b7f85c62b931f3e346d3f6dce39428a9636124682df8234a2f2d09fb4a84"
+    sha256 arm64_sequoia:     "0646360105d2611efbfbe0e5f88c0ccea3cfdbd1784e6c6701f7f9242359b8f6"
+    sha256 arm64_linux:       "138ebb7c2402942cebd343faddb9638b2ab92826fa2e40cd67c1adba65ceeb53"
+    sha256 x86_64_linux:      "1431696f1e2e024270e3af16b712cac2a83e14211f33f175d23f85cf515f0643"
+  end
+
   keg_only :versioned_formula
 
   depends_on "httpd" => [:build, :test]

@@ -32,6 +32,15 @@ class PhpAT82Debug < Formula
     regex(/href=.*?php[._-]v?(#{Regexp.escape(version.major_minor)}(?:\.\d+)*)\.t/i)
   end
 
+  bottle do
+    root_url "https://ghcr.io/v2/shivammathur/php"
+    sha256 arm64_golden_gate: "894b53ae534d063192472d7bd5a7cc2ae1c213769149ff0959f1171a3d2553c7"
+    sha256 arm64_tahoe:       "8a89a2ffe29eef9846928939cbfc39e83554452c80e0f6750551a53562fcd9b2"
+    sha256 arm64_sequoia:     "96089eecfce2d855c432e8cd4c1fdc4340fb34612c00e9e0e731969a9250dc7e"
+    sha256 arm64_linux:       "295111febea776cd5ef6271dc65a6a86bfe3ab4713e4aeefcdbcc1ef13b5b9a2"
+    sha256 x86_64_linux:      "3e41e882dd74d02df87859ab30f6ccfd3363dfc300e4201144dd16b8a29e7fe2"
+  end
+
   keg_only :versioned_formula
 
   # Security Support Until 31 Dec 2026

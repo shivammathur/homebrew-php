@@ -29,6 +29,15 @@ class PhpAT81Debug < Formula
   ]
   revision 7
 
+  bottle do
+    root_url "https://ghcr.io/v2/shivammathur/php"
+    sha256 arm64_golden_gate: "5476429e4b9fd2d8c8448ceb5182726595fb56a3be2ff06eb9960e1476cc8b19"
+    sha256 arm64_tahoe:       "4a588fbf9fad19777ce56efd18793a51db8d8564f15b1263155eb44b37f9afa6"
+    sha256 arm64_sequoia:     "c37d1ba67605eeafe5c8bed376b09f39d2d5b9c57dd075acb6fe75947bd5b19b"
+    sha256 arm64_linux:       "b904a501639084a6be72d029b4a61d08efd11bec932a1361f39fa7d878bfcdb9"
+    sha256 x86_64_linux:      "da8d750094364aae27ccf10ce8fcad0053b151f072e882282f280714ce0e68db"
+  end
+
   keg_only :versioned_formula
 
   # Security Support Until 31 Dec 2025

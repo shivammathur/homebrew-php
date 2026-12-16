@@ -8,6 +8,15 @@ class PhpAT56 < Formula
   revision 21
   compatibility_version 1
 
+  bottle do
+    root_url "https://ghcr.io/v2/shivammathur/php"
+    sha256 arm64_golden_gate: "f4c6e4c83c35377f7e1f4465f74651b9c97d3d48426f2528ced008ed82e9e76a"
+    sha256 arm64_tahoe:       "afd56e5d84bb92d1078f628736d066d509db0303246da5de07e5e5baed1869b5"
+    sha256 arm64_sequoia:     "bdf6a16431e69327ddc3f61bf4eab75d48685976ce2a0c81aa399d05ebacecd8"
+    sha256 arm64_linux:       "24c661a7ebe75fd0aef3f1b671cf4d34a99c8e33798208dd2250c8591c19d82e"
+    sha256 x86_64_linux:      "eea5b569a6651daf41c89daebac6f70728c5e6bfd0133407d4660b7571e2bb39"
+  end
+
   keg_only :versioned_formula
 
   # This PHP version is not supported upstream as of 2018-12-31.
