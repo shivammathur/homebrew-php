@@ -1,11 +1,11 @@
 class PhpAT80DebugZts < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/5d85325de4b739456646af9ac824015bb250b293.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/283adc7965cc204b3e245bbb1e0d85c9e3854344.tar.gz"
   version "8.0.30"
-  sha256 "03b3915a8a35907eac68dd93013896677fc73c23f70cd538fdbd477098bd3481"
+  sha256 "61df6f3a394c7c2185075073506cf357d3984c64c7809f3995995b30b7056857"
   license "PHP-3.01"
-  revision 12
+  revision 13
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
