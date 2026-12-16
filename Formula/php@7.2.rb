@@ -1,11 +1,11 @@
 class PhpAT72 < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/31b9324026a97a5255ffa24107c48c6e2a9c0a8b.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/b5fab7d6baf1aecc794987fa899d7ad5caa073e5.tar.gz"
   version "7.2.34"
-  sha256 "c68605c387149e04a20b193fcb93c8b65a859b7ab3f4b77b12339f83d6583319"
+  sha256 "597200f15e3bddb823976cc4bc403fcdbd4f805dbf66b73af76bc4f94956fa31"
   license "PHP-3.01"
-  revision 20
+  revision 21
   compatibility_version 1
 
   bottle do
