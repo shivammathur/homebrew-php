@@ -1,11 +1,11 @@
 class PhpAT73Debug < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/2013f21a26a5d3d3adefc2a6f903ff28ad2334e6.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/e851339e6599b6d215839e92bf08dd2fa3733a1e.tar.gz"
   version "7.3.33"
-  sha256 "69bf22cebb9cb2c381ca68be7088fdff5751c37d667286f9f11ff984e8fe5889"
+  sha256 "0d97b89821742007aa7f907af5383ea98547f331a6afb307e7107d4b4b1b19f7"
   license "PHP-3.01"
-  revision 19
+  revision 20
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
