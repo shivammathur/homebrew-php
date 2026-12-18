@@ -1,9 +1,9 @@
 class PhpAT56DebugZts < Formula
   desc "General-purpose scripting language"
   homepage "https://secure.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/8037d554a77c044bc75fb786ecc55bebc3e142c9.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/04fbf9492ad4e7f443392f7a69622af95e3f1188.tar.gz"
   version "5.6.40"
-  sha256 "99828feba2248ea87cba9e5c4a1f2b70b847b3a8eeee047d215f532ab7e2e1ba"
+  sha256 "35083c568742a97aaf77aeed8f7d1934ab79aa4d66f0c1ccaff0cccad3a47499"
   license "PHP-3.01"
   revision 12
 
@@ -70,8 +70,6 @@ class PhpAT56DebugZts < Formula
   end
 
   def install
-    inreplace "pear/Makefile.frag", "http://pear.php.net/", "https://pear.php.net/"
-
     # The runtime probe can misdetect glibc's POSIX readdir_r in build containers.
     ENV["ac_cv_what_readdir_r"] = "POSIX" if OS.linux?
 
