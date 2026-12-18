@@ -9,12 +9,13 @@ class PhpAT72DebugZts < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/shivammathur/php"
-    manifest_sha256 "bb79ec099bbb0f7b7dcbb74f56876963009bad1d58a54a29774f7868f8b92dff"
-    sha256 arm64_golden_gate: "be3ee63316c95dde6df2d4f9b5a452d92bec5f0e4ca77363316d91671626bafd"
-    sha256 arm64_tahoe:       "99a70f6888c823e37a9fc2568b1b3fd0ff199bca067f77aeab406ff783ab4bde"
-    sha256 arm64_sequoia:     "0470a9dac3c5c35520559bd5a8dcbc80add41233534ea9b829d6dc13e659d189"
-    sha256 arm64_linux:       "704bfbf5c0b224339253de087f77bfc441c37c408373a3d1ee935087dcc1cd7d"
-    sha256 x86_64_linux:      "b67059238e6f0a5145dc9efc5f63ab8bc1d39f3267f8f00f9d46d5933a685480"
+    rebuild 1
+    manifest_sha256 "d2860ee3caaa316e779efc58b134d8e79c7ac72029e967bec4b4ad0413b715b3"
+    sha256 arm64_golden_gate: "f173c257337afc5a78f560ef1e56e6428d7b897de490f72542b7094fe4287429"
+    sha256 arm64_tahoe:       "6841cc21fb0dc8e9f3f158221c1f1fc32d417f9f219b9b7ddac874054e4fd5f5"
+    sha256 arm64_sequoia:     "da8e45e6cbd402507b768b1aa800d6428b38b15c72ec1f72b5e3bc765e31c5a6"
+    sha256 arm64_linux:       "d36c6ded74fea602d3097199a16886efcfdca0592c91312712580ec8cc5eb22e"
+    sha256 x86_64_linux:      "c6589c9c1f7e82cb10aae251279a2f7e660c628c1a30eea69fb6b471dafa6619"
   end
 
   keg_only :versioned_formula
