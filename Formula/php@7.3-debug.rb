@@ -1,9 +1,9 @@
 class PhpAT73Debug < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/e851339e6599b6d215839e92bf08dd2fa3733a1e.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/bf7eb9c3f8027ef781e4e67f5459bc885d735690.tar.gz"
   version "7.3.33"
-  sha256 "0d97b89821742007aa7f907af5383ea98547f331a6afb307e7107d4b4b1b19f7"
+  sha256 "cfca3fa7269178b51191c861c25a022b57d81e885f408904ffe34e0d4b5d6841"
   license "PHP-3.01"
   revision 20
 
