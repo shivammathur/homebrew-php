@@ -1,9 +1,9 @@
 class PhpAT71 < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/d0e879bca8f7d8a070077113d841e81624c40b15.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/751a652c6ab96a2a6df14c7061c1a9e4bead307a.tar.gz"
   version "7.1.33"
-  sha256 "b7a2d1411c65748cd6541673653348bb99b1d3225c6c7adcbfa8217d79d81a27"
+  sha256 "0962261b8492bd6fa184c666b576e15bafa755bd421778b58260c68959f89864"
   license "PHP-3.01"
   revision 20
   compatibility_version 1
