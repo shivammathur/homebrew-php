@@ -1,9 +1,9 @@
 class PhpAT74Zts < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/6961226b4bbd84e1531043beb03c505c5d6cdcde.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/16c792ffdee6416b21b9ceea71feb3ea56867647.tar.gz"
   version "7.4.33"
-  sha256 "068990653be382b044838a5a65f3de1751b2abb278e2578c5104fd9c526cdabb"
+  sha256 "54e333936c57504efa9ebd3eb68c6f6e7b2c45a75488368ceb771bdb6dcbdbd8"
   license "PHP-3.01"
   revision 12
 
