@@ -1,9 +1,9 @@
 class PhpAT81DebugZts < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/shivammathur/php-src-backports/archive/bb04eadad34ce84b3a0e2752b4a07723a1e8719f.tar.gz"
+  url "https://github.com/shivammathur/php-src-backports/archive/437c350d6e0bb93eb7aadf69af6c5bd9573ccd95.tar.gz"
   version "8.1.34"
-  sha256 "889d7675e6141e37f165726cd866e5ce7c150237b7401370f02895caba54f664"
+  sha256 "858f199a76a17515d76f9ebcc8e9326d1cc602974f3cd5a5b3a5269d931f762e"
   license all_of: [
     "PHP-3.01",
 
