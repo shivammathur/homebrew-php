@@ -1,9 +1,9 @@
 class PhpAT87Zts < Formula
   desc "General-purpose scripting language"
   homepage "https://www.php.net/"
-  url "https://github.com/php/php-src/archive/fd39caf3c7cbdcc68f1fc8dbae0c1b0e72c46766.tar.gz?commit=fd39caf3c7cbdcc68f1fc8dbae0c1b0e72c46766"
+  url "https://github.com/php/php-src/archive/8883eab4a30df1568aa0eea063afbfff57d57fed.tar.gz?commit=8883eab4a30df1568aa0eea063afbfff57d57fed"
   version "8.7.0"
-  sha256 "e4a367ecdf96991d881be5d2f8276f8b777564e9a73eb0d7e83942c3cdb5ccc8"
+  sha256 "a2555e17a694bba22359837fa8501b62ded94ba2f69ea3b0b24452162d2dfb00"
   license all_of: [
     "PHP-3.01",
 
